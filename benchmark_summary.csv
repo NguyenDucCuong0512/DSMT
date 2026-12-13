@@ -1,0 +1,4 @@
+algorithm,pairs,repeats,seed,mean_distance_m,mean_time_ms,mean_visits,mean_unique,visit_reduction_pct,speedup,distance_mismatches,invalid_paths
+Dijkstra,500,5,42,2536.352864848743,0.109155680,510.584000,510.584000,0.000000,1.000000,0,0
+Bidirectional Dijkstra,500,5,42,2536.352864848743,0.069573640,178.036000,178.036000,65.130909,1.568923,0,0
+A*,500,5,42,2536.352864848743,0.031637200,80.032000,80.032000,84.325400,3.450232,0,0
